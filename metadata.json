@@ -1,0 +1,7 @@
+{
+  "name": "Mais Vida",
+  "description": "Aplicativo de agendamento clínico e carteirinha digital.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
